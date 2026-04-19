@@ -40,6 +40,8 @@ Articles and blogposts related to Technical Debt.
 - [What is Evolutionary Design? - Adi Bolboaca](https://mozaicworks.com/blog/what-is-evolutionary-design/)
 
 
+- [Agent Shadow Brain](https://github.com/theihtisham/agent-shadow-brain) - Self-evolving AI coding intelligence with infinite memory, genetic algorithm self-evolution, predictive bug detection, PageRank knowledge graphs, swarm intelligence, and adversarial defense.
+- [Omni Skills Forge](https://github.com/theihtisham/omni-skills-forge) - 50,000+ curated AI agent skills for Claude Code, Cursor, Copilot, Windsurf, Cline.
 ## Books
 
 Books related to Technical Debt.
